@@ -1,9 +1,9 @@
+import logo from './assets/images/logo.jpg';
 export default function App() {
   return (
     <div className="p-10">
-      <h1 className="text-4xl font-bold text-blue-600">
-
-      </h1>
+    <img className='size-60  ms-10 mr-10' src={logo} alt="" />
+    
     </div>
   )
 }
